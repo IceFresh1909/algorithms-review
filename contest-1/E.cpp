@@ -9,11 +9,11 @@ int main() {
   int n;
   std::cin >> n;
   std::vector<int> a(n);
-  for (int i = 0; i < n; i++) {
+  for (int i = 0; i < n; ++i) {
     std::cin >> a[i];
   }
   std::vector<int> b(n);
-  for (int i = 0; i < n; i++) {
+  for (int i = 0; i < n; ++i) {
     std::cin >> b[i];
   }
   int q;
